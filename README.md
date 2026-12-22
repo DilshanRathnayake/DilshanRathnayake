@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Lahiru Dilshan Rathnayake</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00A8E8¢er=true&vCenter=true&width=650&lines=BSc+(Hons)+CS+(Cyber+Security)+Undergraduate;Aspiring+Network+%26+Security+Engineer;Cisco+Packet+Tracer+%7C+Routing+%26+Switching+%7C+Python;Seeking+a+2026%2F2027+Networking+%2F+Security+Internship" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00A8E8¢er=true&vCenter=true&width=650&lines=BSc(Hons)+Computer+Science+(Cyber+Security);Aspiring+Network+and+Security+Engineer;Cisco+Packet+Tracer+and+Python;Seeking+a+2026+2027+Internship" alt="Typing SVG" />
 </p>
 
 ---
@@ -45,7 +45,7 @@
 
 ### 📫 Connect With Me
 <p align="left">
-  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/preload/?_bprMode=vanilla)">
+  <a href="https://www.linkedin.com/in/lahiru-rathnayake-083745330/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:lahirudilshanr2003@gmail.com">
